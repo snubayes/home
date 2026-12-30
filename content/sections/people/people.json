@@ -48,42 +48,6 @@
     {
       "visible": true,
       "affiliation": "Seoul National University",
-      "name": "Seongmin Kim",
-      "description": "통계학과 박사과정생입니다.",
-      "subjects": [
-        "Bayesian statistics"
-      ],
-      "image": {
-        "src": "../../images/people/smkim.jpeg",
-        "alt": "profile picture of Seongmin Kim",
-        "linkTo": ""
-      },
-      "alumni": false,
-      "contacts": [
-        {
-          "type": "tel",
-          "content": [
-            "+82-2-880-8138"
-          ]
-        },
-        {
-          "type": "email",
-          "content": [
-            "zlatjdals@snu.ac.kr"
-          ]
-        },
-        {
-          "type": "office",
-          "content": [
-            "25-312"
-          ]
-        }
-      ],
-      "degree": "Ph.D. Student"
-    },
-    {
-      "visible": true,
-      "affiliation": "Seoul National University",
       "name": "Jeunghun Oh",
       "description": "통계학과 박사과정생입니다.",
       "subjects": [
@@ -116,78 +80,6 @@
         }
       ],
       "degree": "Ph.D. Student"
-    },
-    {
-      "visible": true,
-      "affiliation": "Seoul National University",
-      "name": "Jaewook Han",
-      "description": "통계학과 석사과정생입니다.",
-      "subjects": [
-        "Bayesian statistics"
-      ],
-      "image": {
-        "src": "../../images/people/jwhan.jpeg",
-        "alt": "profile picture of Jaewook Han",
-        "linkTo": ""
-      },
-      "alumni": true,
-      "contacts": [
-        {
-          "type": "tel",
-          "content": [
-            "+82-2-880-8138"
-          ]
-        },
-        {
-          "type": "email",
-          "content": [
-            "jwhanstat@snu.ac.kr"
-          ]
-        },
-        {
-          "type": "office",
-          "content": [
-            "25-312"
-          ]
-        }
-      ],
-      "degree": "M.S. Student"
-    },
-    {
-      "visible": true,
-      "affiliation": "Seoul National University",
-      "name": "Hyunyeon Kim",
-      "description": "통계학과 석사과정생입니다.",
-      "subjects": [
-        "Bayesian statistics"
-      ],
-      "image": {
-        "src": "../../images/people/hykim.jpeg",
-        "alt": "profile picture of Hyunyeon Kim",
-        "linkTo": ""
-      },
-      "alumni": true,
-      "contacts": [
-        {
-          "type": "tel",
-          "content": [
-            "+82-2-880-8138"
-          ]
-        },
-        {
-          "type": "email",
-          "content": [
-            "sfwdus@snu.ac.kr"
-          ]
-        },
-        {
-          "type": "office",
-          "content": [
-            "25-312"
-          ]
-        }
-      ],
-      "degree": "M.S. Student"
     },
     {
       "visible": true,
@@ -228,14 +120,50 @@
     {
       "visible": true,
       "affiliation": "Seoul National University",
-      "name": "Junyeong Kim",
-      "description": "통계학과 석사과정생입니다.",
+      "name": "Hyunyeon Kim",
+      "description": "통계학과 박사과정생입니다.",
+      "subjects": [
+        "Bayesian statistics"
+      ],
+      "image": {
+        "src": "../../images/people/hykim.jpeg",
+        "alt": "profile picture of Hyunyeon Kim",
+        "linkTo": ""
+      },
+      "alumni": false,
+      "contacts": [
+        {
+          "type": "tel",
+          "content": [
+            "+82-2-880-8138"
+          ]
+        },
+        {
+          "type": "email",
+          "content": [
+            "sfwdus@snu.ac.kr"
+          ]
+        },
+        {
+          "type": "office",
+          "content": [
+            "25-305"
+          ]
+        }
+      ],
+      "degree": "Ph.D. Student"
+    },
+    {
+      "visible": true,
+      "affiliation": "Seoul National University",
+      "name": "Joonyoung Kim",
+      "description": "통계학과 박사과정생입니다.",
       "subjects": [
         "Bayesian statistics"
       ],
       "image": {
         "src": "../../images/people/jykim.jpg",
-        "alt": "profile picture of Junyeong Kim",
+        "alt": "profile picture of Jounyoung Kim",
         "linkTo": ""
       },
       "alumni": false,
@@ -259,13 +187,84 @@
           ]
         }
       ],
-      "degree": "M.S. Student"
+      "degree": "Ph.D. Student"
+    },
+    {
+      "visible": true,
+      "affiliation": "Seoul National University",
+      "name": "Jueun Yu",
+      "description": "통계학과 박사과정생입니다.",
+      "subjects": [
+        "Bayesian statistics"
+      ],
+      "image": {
+        "src": "../../images/people/jeyu.jpeg",
+        "alt": "profile picture of Jueun Yu",
+        "linkTo": ""
+      },
+      "alumni": false,
+      "contacts": [
+        {
+          "type": "tel",
+          "content": [
+            "+82-2-880-8138"
+          ]
+        },
+        {
+          "type": "email",
+          "content": [
+            "jueun.yu@snu.ac.kr"
+          ]
+        },
+        {
+          "type": "office",
+          "content": [
+            "25-310"
+          ]
+        }
+      ],
+      "degree": "Ph.D. Student"
+    },
+    {
+      "visible": true,
+      "affiliation": "Seoul National University",
+      "name": "Seongmin Kim",
+      "subjects": [
+        "Bayesian statistics"
+      ],
+      "image": {
+        "src": "../../images/people/smkim.jpeg",
+        "alt": "profile picture of Seongmin Kim",
+        "linkTo": ""
+      },
+      "alumni": true,
+      "contacts": [
+        {
+          "type": "tel",
+          "content": [
+            "+82-2-880-8138"
+          ]
+        },
+        {
+          "type": "email",
+          "content": [
+            "zlatjdals@snu.ac.kr"
+          ]
+        },
+        {
+          "type": "office",
+          "content": [
+            "25-312"
+          ]
+        }
+      ],
+      "degree": "Ph.D. Alumni",
+      "description": "Thesis: Bayesian Inference for High-Dimensional Dependence Structures (2026)."
     },
     {
       "visible": true,
       "affiliation": "Seoul National University",
       "name": "Hosu Kim",
-      "description": "통계학과 석사과정생입니다.",
       "subjects": [
         "Bayesian statistics"
       ],
@@ -274,7 +273,7 @@
         "alt": "profile picture of Hosu Kim",
         "linkTo": ""
       },
-      "alumni": false,
+      "alumni": true,
       "contacts": [
         {
           "type": "tel",
@@ -295,7 +294,44 @@
           ]
         }
       ],
-      "degree": "M.S. Student"
+      "degree": "M.S. Alumni",
+      "description": "Thesis: Concatenation-based Positional Encoding for Transformer Models: Proposal and Performance Analysis (2026)."
+    },
+    {
+      "visible": true,
+      "affiliation": "Seoul National University",
+      "name": "Jaewook Han",
+      "subjects": [
+        "Bayesian statistics"
+      ],
+      "image": {
+        "src": "../../images/people/jwhan.jpeg",
+        "alt": "profile picture of Jaewook Han",
+        "linkTo": ""
+      },
+      "alumni": true,
+      "contacts": [
+        {
+          "type": "tel",
+          "content": [
+            "+82-2-880-8138"
+          ]
+        },
+        {
+          "type": "email",
+          "content": [
+            "jwhanstat@snu.ac.kr"
+          ]
+        },
+        {
+          "type": "office",
+          "content": [
+            "25-312"
+          ]
+        }
+      ],
+      "degree": "M.S. Student",
+      "description": "Thesis: Bernstein-von Mises Theorem for Approximately Linear Functionals of Covariance Matrix under Gaussian Model (2025)."
     },
     {
       "visible": true,
@@ -889,7 +925,7 @@
         "Bayesian statistics"
       ],
       "name": "Sewon Park",
-      "affiliation": "Samsung SDS",
+      "affiliation": "Department of Statistics, Sookmyung Women's University",
       "degree": "Ph.D. Alumni",
       "contacts": [
         {
@@ -913,7 +949,7 @@
         "Bayesian statistics"
       ],
       "name": "Kwangmin Lee",
-      "affiliation": "University of wisconsin madison",
+      "affiliation": "Department of Statistics, Chonnam National University",
       "degree": "Ph.D. Alumni",
       "contacts": [
         {
